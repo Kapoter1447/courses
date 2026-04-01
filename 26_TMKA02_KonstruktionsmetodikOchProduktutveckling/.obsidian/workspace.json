@@ -1,0 +1,218 @@
+{
+  "main": {
+    "id": "bce856bd77c083ea",
+    "type": "split",
+    "children": [
+      {
+        "id": "d21d71aa9268e4d2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b8449a3bb230e4fb",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bdc14ffe51ab2a6f",
+    "type": "split",
+    "children": [
+      {
+        "id": "1b7a2800a0b471c8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bedc5920f60d4710",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0e975d5815694040",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e7b1ce205489015c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 299.50418853759766
+  },
+  "right": {
+    "id": "3a7e9230227285ba",
+    "type": "split",
+    "children": [
+      {
+        "id": "7ac532b0fa2137b7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "edab303d5ed8b9d3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "975dbee0c560c06a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "06088de96c58e6aa",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "0e2da9bcfc279116",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "mathpad:Open Mathpad": false
+    }
+  },
+  "active": "b8449a3bb230e4fb",
+  "lastOpenFiles": [
+    "Projekt 2 intro föreläsning.md",
+    "Projekt 2 intro lektion.md",
+    "Excalidraw/Labb.md",
+    "Labbförberedelse.md",
+    "Bilder/Pasted image 20260311095007.png",
+    "Bilder/Pasted Image 20260311092105_163.png",
+    "Övrigt.md",
+    "Bilder/Pasted image 20260311091253.png",
+    "Bilder/Pasted image 20260311091230.png",
+    "Bilder/Pasted image 20260311091220.png",
+    "Bilder/Pasted image 20260311091211.png",
+    "Bilder/Pasted image 20260311090527.png",
+    "Bilder/Pasted image 20260311085842.png",
+    "Bilder/Pasted image 20260310121748.png",
+    "Bilder/Pasted Image 20260310115522_962.png",
+    "3. Materialmodeller –  elasticitet, plasticitet.md",
+    "15. Tentaföreläsning.md",
+    "Templates/Kursämne-Template.md",
+    "Excalidraw/Scripts/Downloaded/Split Ellipse.md",
+    "Excalidraw/Scripts/Downloaded/Split text by lines.md",
+    "Excalidraw/Allmänt plugg.md",
+    "13. Fleraxliga tillstånd – Hookes generaliserade lag,  ångpanneformlerna.md",
+    "8.  Balkar – normalspänning,  plana ytors geometrier.md",
+    "10. Balkar – skev böjning,  elastiska linjens ekvation.md",
+    "5. Stångbärverk.md",
+    "7. Balkar – snittstorheter.md",
+    "6. Vridning – cirkulära  tvärsnitt, plasticering.md",
+    "1-2.  Introduktion – intro hållf, normalspänning & töjning, skjuvspänning & töjning.md",
+    "Excalidraw/Tentaföreläsning.md",
+    "Excalidraw/Le20260218.excalidraw.md",
+    "14. Fleraxliga tillstånd – Mohrs spännings- och  töjningscirkel.md",
+    "Excalidraw/14Mohrscirklar_kr.md",
+    "Excalidraw/Drawing 2026-03-03 13.15.10.excalidraw.md",
+    "Untitled.canvas",
+    "Templates",
+    "Excalidraw/Scripts/Downloaded/Set Grid.md",
+    "Excalidraw/Drawing 2026-03-02 10.17.31_0.excalidraw.md",
+    "Excalidraw/13FleraxligaTillstånd_kr.md",
+    "Excalidraw/Scripts/Downloaded",
+    "Excalidraw/Scripts",
+    "Ink/Drawing/2026.2.17 - 13.45pm.drawing",
+    "Excalidraw",
+    "Ink/Drawing/2026.2.17 - 13.16pm.drawing",
+    "Ink/Drawing/2026.2.17 - 13.15pm.drawing",
+    "Ink/Drawing",
+    "Ink",
+    "Bilder"
+  ]
+}

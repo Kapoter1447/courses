@@ -1,0 +1,7 @@
+{
+  "cssTheme": "Obsidian gruvbox",
+  "accentColor": "#ff5900",
+  "enabledCssSnippets": [
+    "export"
+  ]
+}

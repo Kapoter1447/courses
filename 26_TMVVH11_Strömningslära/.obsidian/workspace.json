@@ -1,0 +1,254 @@
+{
+  "main": {
+    "id": "bce856bd77c083ea",
+    "type": "split",
+    "children": [
+      {
+        "id": "81300ec1d5c62b19",
+        "type": "tabs",
+        "dimension": 58.53293413173653,
+        "children": [
+          {
+            "id": "66ac62ef2cdae321",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "Fö3_TMMV11_26VT2.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Fö3_TMMV11_26VT2"
+            }
+          },
+          {
+            "id": "3d4480cab0401d41",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Fö3.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Fö3"
+            }
+          }
+        ]
+      },
+      {
+        "id": "19ab7838d1589b0e",
+        "type": "tabs",
+        "dimension": 41.46706586826347,
+        "children": [
+          {
+            "id": "1caf2939686beed0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "3. Strålning, Intro till Modellering och simulering (M&S) av värme-kylproblem.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "3. Strålning, Intro till Modellering och simulering (M&S) av värme-kylproblem"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bdc14ffe51ab2a6f",
+    "type": "split",
+    "children": [
+      {
+        "id": "1b7a2800a0b471c8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bedc5920f60d4710",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0e975d5815694040",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "mohr",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e7b1ce205489015c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 299.50418853759766
+  },
+  "right": {
+    "id": "3a7e9230227285ba",
+    "type": "split",
+    "children": [
+      {
+        "id": "7ac532b0fa2137b7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "edab303d5ed8b9d3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "975dbee0c560c06a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "06088de96c58e6aa",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "0e2da9bcfc279116",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Excalidraw/Allmänt plugg.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Allmänt plugg"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-excalidraw-plugin:New drawing": false
+    }
+  },
+  "active": "1caf2939686beed0",
+  "lastOpenFiles": [
+    "3. Strålning, Intro till Modellering och simulering (M&S) av värme-kylproblem.pdf",
+    "Fö3_TMMV11_26VT2.pdf",
+    "3. Strålning, Intro till Modellering och simulering (M&S) av värme-kylproblem.md",
+    "Files/Pasted image 20260401093800.png",
+    "Files/Pasted image 20260401093743.png",
+    "Files/Pasted image 20260401092902.png",
+    "Files/Pasted image 20260401092502.png",
+    "Files/Pasted image 20260401092122.png",
+    "Files/Pasted image 20260401090835.png",
+    "Excalidraw/Fö3.md",
+    "Files/Pasted image 20260401090215.png",
+    "Files/Pasted image 20260401090033.png",
+    "Files/Pasted image 20260401085902.png",
+    "Files/Pasted image 20260401085406.png",
+    "Excalidraw/Fö2.md",
+    "Templates/Kursämne-Template.md",
+    "2. Konvektion, Nusselttalet.md",
+    "1. Värmeöverföring, Värmeledning.md",
+    "1. Värmeöverföring, Värmeledning.pdf",
+    "Excalidraw/Fö1.md",
+    "4. Flänsar, Inlämningsuppgiften (UPG).md",
+    "7. Bernoullis utvidgade ekvation, Förluster.md",
+    "8. Pumpar, Laborationen, UPG redovisning.md",
+    "5. Värmegenomgång, Instationär värmeöverföring.md",
+    "6. Introduktion till strömningslära, Rörströmning, Bernoullis ekvation.md",
+    "TMMV11_Kursinfo_26VT2.pdf",
+    "11.  Balkar – elementarfall, plasticering.md",
+    "12.  Instabilitet - Fjädermodeller, axialbelastade balkar, Eulers knäckfall.md",
+    "14. Fleraxliga tillstånd – Mohrs spännings- och  töjningscirkel.md",
+    "Excalidraw/Allmänt plugg 3.md",
+    "Excalidraw/Allmänt plugg 2.md",
+    "Excalidraw/Allmänt plugg.md",
+    "8.  Balkar – normalspänning,  plana ytors geometrier.md",
+    "7. Balkar – snittstorheter.md",
+    "13. Fleraxliga tillstånd – Hookes generaliserade lag,  ångpanneformlerna.md",
+    "10. Balkar – skev böjning,  elastiska linjens ekvation.md",
+    "9. Balkar – skjuvspänning,  skjuvcentrum.md",
+    "Övrigt.md",
+    "6. Vridning – cirkulära  tvärsnitt, plasticering.md",
+    "Untitled.canvas",
+    "Templates",
+    "Excalidraw/Scripts/Downloaded",
+    "Excalidraw/Scripts",
+    "Ink/Drawing/2026.2.17 - 13.45pm.drawing",
+    "Excalidraw",
+    "Ink/Drawing/2026.2.17 - 13.16pm.drawing",
+    "Ink/Drawing/2026.2.17 - 13.15pm.drawing"
+  ]
+}

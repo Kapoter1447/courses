@@ -1,0 +1,7 @@
+@media print {
+  img {
+    width: 100%; /* Gör att bilden tar upp hela bredden */
+    max-width: 800px; /* Eller sätt en specifik maxgräns */
+    height: auto;
+  }
+}

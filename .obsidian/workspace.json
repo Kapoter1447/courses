@@ -1,0 +1,214 @@
+{
+  "main": {
+    "id": "bce856bd77c083ea",
+    "type": "split",
+    "children": [
+      {
+        "id": "0f9e7237bcf29a08",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d575a0974201b218",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bdc14ffe51ab2a6f",
+    "type": "split",
+    "children": [
+      {
+        "id": "1b7a2800a0b471c8",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bedc5920f60d4710",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "0e975d5815694040",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "e7b1ce205489015c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 299.50418853759766
+  },
+  "right": {
+    "id": "3a7e9230227285ba",
+    "type": "split",
+    "children": [
+      {
+        "id": "7ac532b0fa2137b7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "edab303d5ed8b9d3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "975dbee0c560c06a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "06088de96c58e6aa",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "0e2da9bcfc279116",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "bedc5920f60d4710",
+  "lastOpenFiles": [
+    "26_TMHL22/Stångbärverk.md",
+    "26_TMHL22/Fö - Vridning (SKRÄP).md",
+    "26_TMHL22",
+    "Untitled.md",
+    "26_TMKA02/Bilder/Pasted image 20260212110000.png",
+    "TMKA02/Bilder/Untitled.md",
+    "26_TMKA02/Bilder",
+    "26_TMKA02/Bilder/Pasted image 20260212112653.png",
+    "26_TMKA02/Bilder/Pasted image 20260212112533.png",
+    "26_TMKA02/Bilder/Pasted image 20260212112340.png",
+    "26_TMKA02/Bilder/Pasted image 20260212111524.png",
+    "26_TMKA02/Bilder/Pasted image 20260212111252.png",
+    "26_TMKA02/Bilder/Pasted image 20260212110126.png",
+    "Pasted image 20260202114113.png",
+    "Pasted image 20260202114109.png",
+    "26_TMKA02/DFM DFA.md",
+    "26_TMKA02/Konceptfas - Produktutveckling.md",
+    "26_TMKA02/Layout- och systemkonstruktion.md",
+    "26_TMKA02/O-ring.md",
+    "26_TMKA02/LE - Layout.md",
+    "TSRT04/MATLAB - Cheat Sheet.md",
+    "26_TMKA02",
+    "TMKM12/Föreläsning 5 - Metalliska material - Härdningsmekanismer.md",
+    "TSRT04/Fö1 - Intro.md",
+    "TSRT04",
+    "TMKM12/Föreläsning 6 - Metalliska material - Metallurgi och tillverkningsteknik.md",
+    "TMKM12/Föreläsning 9 - Sammanfattning och Exempel.md",
+    "TMKM12/Föreläsning 8 - Korrosion och korrosionsskydd.md",
+    "TMKM12/Föreläsning 7 - Polymerer.md",
+    "TMKM12/Labbförberedelser.md",
+    "TMKM12/Lektion.md",
+    "TMKM12/Images/Pasted image 20251211085356.png",
+    "TMKM12/Lektion 4-timmarspasset.md",
+    "TMKM12/Presentationskladd.md",
+    "Untitled.base",
+    "TMKM12/Begrepp/Monomerer.md",
+    "TMKM12/Begrepp",
+    "TMPR02/Föreläsningar/Nycklar till framgång.md",
+    "TMKM12/Images",
+    "TMME63/Masscentrum och Centroid.md",
+    "24_TATB01/TO DO.md",
+    "24_TATB01/FÖ 3/Talmängder.md",
+    "24_TATB01/FÖ 3",
+    "24_TATB01/FÖ 2",
+    "24_TATB01/FÖ 1"
+  ]
+}
